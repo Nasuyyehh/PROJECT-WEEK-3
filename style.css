@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0F172A;
+    color: #E5E7EB;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.nav button {
+    background: none;
+    border: none;
+    color: white;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 70vh;
+    background: url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df") center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+/* INPUT */
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 12px;
+    width: 220px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    background: #3A86FF;
+    border: none;
+    color: white;
+    border-radius: 8px;
+}
+
+/* MAP */
+#map {
+    height: 350px;
+}
+
+/* FEATURES */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    padding: 30px;
+    gap: 15px;
+}
+
+.box {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* SECTIONS */
+section { display: none; }
+section.active { display: block; }
+
+/* MOBILE */
+@media(max-width:768px){
+    input { width: 90%; }
+}

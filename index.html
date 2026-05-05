@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TransitEase</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header class="nav">
+    <h1>TransitEase</h1>
+    <nav>
+        <button onclick="switchTab('home')">Home</button>
+        <button onclick="switchTab('features')">Features</button>
+        <button onclick="switchTab('saved')">Saved</button>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="active">
+    <div class="hero">
+        <div class="card">
+
+            <h2>Move Smarter</h2>
+
+            <input id="start" placeholder="Start location">
+            <input id="end" placeholder="Destination">
+
+            <button onclick="findRoute()">Find Route</button>
+
+            <div id="result"></div>
+
+        </div>
+    </div>
+
+    <div id="map"></div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+    <h2>Features</h2>
+
+    <div class="grid">
+        <div class="box">Route Finder</div>
+        <div class="box">Fare Estimator</div>
+        <div class="box">Interactive Map</div>
+        <div class="box">Traffic Indicator</div>
+        <div class="box">Save Route</div>
+    </div>
+</section>
+
+<!-- SAVED -->
+<section id="saved">
+    <h2>Saved Routes</h2>
+    <ul id="list"></ul>
+</section>
+
+</main>
+
+<footer>
+    <p>TransitEase • SDG 11</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
